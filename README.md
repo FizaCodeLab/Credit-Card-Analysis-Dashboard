@@ -105,6 +105,8 @@ Successfully developed an interactive Power BI dashboard that provides a compreh
 - Dashboard Development
 
 # 10. Screenshot
-
+Home Page-
+Credit Card-
+customer transaction-
 
 Data Analytics | Power BI | SQL | Excel | Python
