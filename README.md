@@ -109,4 +109,3 @@ Home Page- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/ma
 Credit Card- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/main/Credit%20Card.png
 customer transaction- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/main/Customer%20Transaction.png
 
-Data Analytics | Power BI | SQL | Excel | Python
