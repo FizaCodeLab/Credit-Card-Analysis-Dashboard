@@ -106,7 +106,7 @@ Successfully developed an interactive Power BI dashboard that provides a compreh
 
 # 10. Screenshot
 Home Page- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/main/Home%20page.png
-Credit Card-
+Credit Card- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/main/Credit%20Card.png
 customer transaction-
 
 Data Analytics | Power BI | SQL | Excel | Python
