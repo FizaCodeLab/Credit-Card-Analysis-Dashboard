@@ -105,7 +105,7 @@ Successfully developed an interactive Power BI dashboard that provides a compreh
 - Dashboard Development
 
 # 10. Screenshot
-Home Page-
+Home Page- https://github.com/FizaCodeLab/Credit-Card-Analysis-Dashboard/blob/main/Home%20page.png
 Credit Card-
 customer transaction-
 
